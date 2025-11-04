@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Sopan Johan Purification",
+      "email": "sopanjohan@gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "Edna ELizabeth Purification",
+      "email": "ednaelizabeth@gmail.com"
+    },
+    {
+      "id": 3,
+      "name": "Mita Juliey Roy",
+      "email": "mita.mjr@gmail.com"
+    },
+    {
+      "id": 4,
+      "name": "Sajib Godfrey Purification",
+      "email": "sajibgodfrey@gmail.com"
+    }
+  ]
+}
